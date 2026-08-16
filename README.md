@@ -1,0 +1,1 @@
+This is one of the Governmental project (Pagoda Digital Directory) that I volunterred as a CEIT student. I worked the data collection process out and created an offline touch-screen friendly UI design for KISOK in Kabaraye Pagoda using Wordpress and XAMPP for database. 
